@@ -1,6 +1,6 @@
 # MyPlugin - Minecraft Bukkit Server Plugin
 
-A feature-rich Bukkit/Spigot plugin for Minecraft 1.20 that provides building utilities, mob spawning, and player management commands.
+A feature-rich Bukkit/Spigot plugin for Minecraft 26.4.1 that provides building utilities, mob spawning, and player management commands.
 
 ## Features
 
@@ -62,7 +62,7 @@ Command | Usage | Description
 ## Technical Details
 
 - **Platform:** Bukkit/Spigot
-- **Minecraft Version:** 1.20.1
+- **Minecraft Version:** 26.4.1
 - **Build System:** Gradle
 - **Language:** Java
 
@@ -91,7 +91,7 @@ src/main/java/com/minecraftplay/
 
 ## Dependencies
 
-- **spigot-api:1.20.1-R0.1-SNAPSHOT** - Official Spigot API for Minecraft 1.20.1
+- **spigot-api:26.4.1-R0.1-SNAPSHOT** - Official Spigot API for Minecraft 26.4.1
 
 ## License
 
