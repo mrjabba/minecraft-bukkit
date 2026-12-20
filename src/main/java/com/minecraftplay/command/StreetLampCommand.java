@@ -57,7 +57,7 @@ public class StreetLampCommand implements PlayerCommand {
 
         // 6. Hang Iron Chain below arm block
         Block chainBlock = armBlock.getRelative(BlockFace.DOWN);
-        chainBlock.setType(Material.CHAIN);
+        chainBlock.setType(Material.IRON_CHAIN);
 
         // 7. Place Lantern below Chain
         Block lanternBlock = chainBlock.getRelative(BlockFace.DOWN);
